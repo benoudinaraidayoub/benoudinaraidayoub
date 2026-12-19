@@ -76,7 +76,7 @@ Developing a multilingual management platform combining intelligent data process
 ## Contact Me
 
 - **GitHub:** [benoudinaraidayoub](https://github.com/benoudinaraidayoub)
-- **LinkedIn:** [My LinkedIn Profile](YOUR_LINKEDIN_URL)
+- **LinkedIn:** [Raid Ayoub Benoudina](https://www.linkedin.com/in/raid-ayoub-benoudina-00373625b/)
 - **Email:** [raidbenoudina@gmail.com](mailto:raidbenoudina@gmail.com)
 
 *"I enjoy building intelligent systems that bring together data, algorithms and engineering to solve real-world problems."
